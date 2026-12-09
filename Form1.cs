@@ -311,6 +311,8 @@ public partial class Form1 : Form
         string study = radDay.Checked
             ? "Өдрийн сургалт"
             : "Оройн сургалт";
+             "Эчнээ анги";
+
 
         string gender = cmbGender.Text;
 
